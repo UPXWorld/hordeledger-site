@@ -1,0 +1,117 @@
+# HordeLedger
+
+> Auction house prices and market analysis for World of Warcraft: WoW Forever, US PvP, Horde. Updated hourly from Blizzard's Game Data API. Every item page states the current market price, cheapest listing, units listed, 7-day range, estimated sales per day, best hours to sell (US Central) and a posting tip, in plain text.
+
+Data last updated 2027-01-02 4:00 US Central. Money is gold (g), silver (s) and copper (c); 1g = 100s = 10000c. "Market price" is the average unit price of the cheapest 25% of units listed. Prices are for one realm's Horde auction house; other realms differ. Fan project, not affiliated with Blizzard.
+
+## Main pages
+- [Market dashboard](https://hordeledger.com/market/): every listed item, searchable and sortable
+- [Crafting materials](https://hordeledger.com/materials/): the busiest herbs, ores, bars, cloth, leather and enchanting materials with 14-day trends
+- [Prices by category](https://hordeledger.com/items/): herbs, ore, cloth, leather, ammo, consumables, recipes and more
+- [Blog](https://hordeledger.com/blog/): market analysis
+- [About and method](https://hordeledger.com/about/): data sources, how numbers are calculated, privacy
+
+## Data
+- [market.csv](https://hordeledger.com/data/market.csv): current price table for all listed items (copper)
+
+## Categories
+- [Herbs](https://hordeledger.com/prices/herbs/)
+- [Cloth](https://hordeledger.com/prices/cloth/)
+- [Leather](https://hordeledger.com/prices/leather/)
+- [Ore, bars & stone](https://hordeledger.com/prices/metal-and-stone/)
+- [Cooking ingredients](https://hordeledger.com/prices/cooking/)
+- [Enchanting materials](https://hordeledger.com/prices/enchanting/)
+- [Engineering parts](https://hordeledger.com/prices/parts/)
+- [Elemental](https://hordeledger.com/prices/elemental/)
+- [Other trade goods](https://hordeledger.com/prices/trade-goods-other/)
+- [Reagents](https://hordeledger.com/prices/reagents/)
+- [Ammo](https://hordeledger.com/prices/ammo/)
+- [Quivers & ammo pouches](https://hordeledger.com/prices/quivers/)
+- [Consumables](https://hordeledger.com/prices/consumables/)
+- [Recipes](https://hordeledger.com/prices/recipes/)
+- [Bags](https://hordeledger.com/prices/bags/)
+- [Quest items](https://hordeledger.com/prices/quest-items/)
+- [Miscellaneous](https://hordeledger.com/prices/miscellaneous/)
+- [Keys](https://hordeledger.com/prices/keys/)
+- [Armor](https://hordeledger.com/prices/armor/)
+- [Weapons](https://hordeledger.com/prices/weapons/)
+
+## Busiest items
+- [Thorium Headed Arrow](https://hordeledger.com/items/thorium-headed-arrow/): ~33c each, ~427,459 sold/day
+- [Thorium Shells](https://hordeledger.com/items/thorium-shells/): ~30c each, ~262,025 sold/day
+- [Jagged Arrow](https://hordeledger.com/items/jagged-arrow/): ~7c each, ~115,385 sold/day
+- [Snowball](https://hordeledger.com/items/snowball/): ~7c each, ~101,255 sold/day
+- [Mithril Gyro-Shot](https://hordeledger.com/items/mithril-gyro-shot/): ~21c each, ~83,361 sold/day
+- [Razor Arrow](https://hordeledger.com/items/razor-arrow/): ~5c each, ~70,749 sold/day
+- [Crafted Solid Shot](https://hordeledger.com/items/crafted-solid-shot/): ~25c each, ~61,026 sold/day
+- [Hi-Impact Mithril Slugs](https://hordeledger.com/items/hi-impact-mithril-slugs/): ~4c each, ~56,958 sold/day
+- [Swiftfeather Arrow](https://hordeledger.com/items/swiftfeather-arrow/): ~3s 99c each, ~56,517 sold/day
+- [Sharp Arrow](https://hordeledger.com/items/sharp-arrow/): ~3c each, ~43,677 sold/day
+- [Accurate Slugs](https://hordeledger.com/items/accurate-slugs/): ~9c each, ~43,610 sold/day
+- [Rockshard Pellets](https://hordeledger.com/items/rockshard-pellets/): ~69c each, ~39,804 sold/day
+- [Heavy Shot](https://hordeledger.com/items/heavy-shot/): ~1c each, ~36,274 sold/day
+- [Crafted Heavy Shot](https://hordeledger.com/items/crafted-heavy-shot/): ~4c each, ~35,830 sold/day
+- [Solid Shot](https://hordeledger.com/items/solid-shot/): ~3c each, ~31,218 sold/day
+- [Crystal Vial](https://hordeledger.com/items/crystal-vial/): ~4s 44c each, ~31,083 sold/day
+- [Runecloth](https://hordeledger.com/items/runecloth/): ~5s 3c each, ~30,018 sold/day
+- [Exploding Shot](https://hordeledger.com/items/exploding-shot/): ~32c each, ~27,156 sold/day
+- [Linen Cloth](https://hordeledger.com/items/linen-cloth/): ~19c each, ~26,833 sold/day
+- [Silk Cloth](https://hordeledger.com/items/silk-cloth/): ~1s 96c each, ~23,621 sold/day
+- [Feathered Arrow](https://hordeledger.com/items/feathered-arrow/): ~66c each, ~23,377 sold/day
+- [Light Shot](https://hordeledger.com/items/light-shot/): ~1c each, ~22,688 sold/day
+- [Precision Arrow](https://hordeledger.com/items/precision-arrow/): ~28c each, ~21,840 sold/day
+- [Mountain Silversage](https://hordeledger.com/items/mountain-silversage/): ~6s 63c each, ~21,629 sold/day
+- [Silverleaf](https://hordeledger.com/items/silverleaf/): ~11c each, ~20,928 sold/day
+- [Leaded Vial](https://hordeledger.com/items/leaded-vial/): ~42c each, ~20,393 sold/day
+- [Rough Arrow](https://hordeledger.com/items/rough-arrow/): ~1c each, ~19,360 sold/day
+- [Peacebloom](https://hordeledger.com/items/peacebloom/): ~11c each, ~19,282 sold/day
+- [Dreamfoil](https://hordeledger.com/items/dreamfoil/): ~39s 46c each, ~18,385 sold/day
+- [Mageweave Cloth](https://hordeledger.com/items/mageweave-cloth/): ~3s 90c each, ~18,110 sold/day
+- [Crafted Light Shot](https://hordeledger.com/items/crafted-light-shot/): ~1c each, ~17,832 sold/day
+- [Thick Leather](https://hordeledger.com/items/thick-leather/): ~5s 12c each, ~17,821 sold/day
+- [Blindweed](https://hordeledger.com/items/blindweed/): ~22s 19c each, ~17,817 sold/day
+- [Sungrass](https://hordeledger.com/items/sungrass/): ~10s 2c each, ~16,976 sold/day
+- [Empty Vial](https://hordeledger.com/items/empty-vial/): ~8c each, ~16,970 sold/day
+- [Stranglekelp](https://hordeledger.com/items/stranglekelp/): ~2s 7c each, ~16,298 sold/day
+- [Stonescale Oil](https://hordeledger.com/items/stonescale-oil/): ~1s 93c each, ~16,284 sold/day
+- [Swiftstrike Shot](https://hordeledger.com/items/swiftstrike-shot/): ~4s 78c each, ~15,441 sold/day
+- [Wool Cloth](https://hordeledger.com/items/wool-cloth/): ~2s 25c each, ~15,251 sold/day
+- [Thorium Bar](https://hordeledger.com/items/thorium-bar/): ~14s 87c each, ~15,036 sold/day
+
+## Blog posts
+- [Bolt of Runecloth Asks 49s 50c. Weaving It Usually Clears Under 4s](https://hordeledger.com/blog/2027-01-01-bolt-of-runecloth-asks-49s-50c-weaving-clears-under-4s/): Bolt of Runecloth spiked to 49s 50c while Runecloth stayed at 5s 49c. Weaving normally clears about 2s 48c a bolt, and past spikes faded within an hour.
+- [Four Items Under 1s Yesterday All Ask About 50s This Morning](https://hordeledger.com/blog/2026-12-31-four-copper-items-all-ask-about-50s-this-morning/): Filet of Redgill went from 9c to 44s 50c in an hour, and three other near-free items now ask about 50s. Earlier jumps faded within a day.
+- [Crystal Vials Cost 4s 43c on the Auction House. The Vendor Charges 5s](https://hordeledger.com/blog/2026-12-30-crystal-vials-cost-4s-43c-the-vendor-charges-5s/): Crystal Vials are 11% cheaper on the Horde auction house than at the vendor, and have been in 355 of 366 scans. Empty Vials are the opposite.
+- [Last Faire, Turn-Ins Peaked on Opening Day. The Next One Is 6 Days Out](https://hordeledger.com/blog/2026-12-29-last-faire-turn-ins-peaked-on-opening-day/): Torn Bear Pelt hit 6s 52c on the December Faire's opening day and is 1s 37c now. Darkmoon turn-ins sit near their floor six days before January's Faire.
+- [Raw Nightfin Snapper Doubled While Its Shelf Nearly Tripled](https://hordeledger.com/blog/2026-12-28-raw-nightfin-snapper-doubled-while-its-shelf-tripled/): Raw Nightfin Snapper went from 99c to 1s 97c in a week while units listed rose 159%. Oil and food fish rose with it; the soup margin is about 80c.
+- [The Index Is Flat at 40.6. Bronze Bar Is Up 17% in Two Weeks](https://hordeledger.com/blog/2026-12-27-index-flat-at-40-6-bronze-bar-up-17-in-two-weeks/): The price index ended the week where it began, but metal bars rose 5% to 28% in two weeks while starter cloth and leather fell 14% to 23%.
+- [Dust of Decay Went From 12c to 2s in an Hour. Last Time It Lasted a Day](https://hordeledger.com/blog/2026-12-26-dust-of-decay-12c-to-2s-in-an-hour/): Dust of Decay jumped from 15c to 2s between two scans, as it did on Dec 22. That spike faded in 26 hours. Sell now, or check the vendor.
+- [Free Action Potion Doubled in a Week. Brewing One Now Clears 11s 76c](https://hordeledger.com/blog/2026-12-25-free-action-potion-doubled-brewing-clears-11s-76c/): Free Action Potion went from 16s 75c to 37s 24c in a week. Blackmouth Oil rose too, but brewing still clears about 11s 76c a potion after the cut.
+- [Linen Cloth Is 8s 91c This Morning. Runecloth Is 4s 98c](https://hordeledger.com/blog/2026-12-24-linen-cloth-costs-more-than-runecloth-this-morning/): Linen Cloth went from 20c to 8s 91c between two scans as stock fell to 1,648. Bolts and bandages made from it did not move.
+- [Eight Bandages Sit at Vendor Price. Heavy Mageweave Is 1c Under It](https://hordeledger.com/blog/2026-12-23-eight-bandages-sit-at-vendor-price/): Eight of ten cloth bandages on the Horde auction house are listed at vendor price. Buy them freely; if you make them, the vendor pays more.
+- [Small Eggs Peaked an Hour Into Winter Veil. They Are Down 92% Since](https://hordeledger.com/blog/2026-12-22-small-eggs-peaked-an-hour-into-winter-veil/): Small Egg hit 21s 45c an hour after Winter Veil opened and costs 1s 71c a week later. Gingerbread Cookies fell 87% and now earn about 3c each.
+- [Herbs Lost Half Their Price in a Week. It Happened in One Evening](https://hordeledger.com/blog/2026-12-21-herbs-lost-half-their-price-in-one-evening/): 30 of 36 busy herbs are cheaper than a week ago. The herb shelf grew from 160,000 to 254,000 units in two hours on December 17 and prices have not recovered.
+- [Raid Week Added 2g 57s to the Basket. Only Elemental Earth Kept Rising](https://hordeledger.com/blog/2026-12-20-raid-week-basket-bump-gone-elemental-earth-kept-rising/): The everyday basket fell from 15g 11s on raid day to 11g 44s. Elemental Earth alone rose 66% and is now 19% of the bill.
+- [Elemental Fire Jumped From 18s to 90s in One Hour. Sell, Don't Chase](https://hordeledger.com/blog/2026-12-19-elemental-fire-jumped-from-18s-to-90s-in-one-hour/): Elemental Fire's cheapest listing went from 18s 30c to 89s 99c in one scan. Four of five earlier jumps faded within hours. Fel Leather's climb looks sturdier.
+- [Black Lotus Halved in an Hour. Flasks Still Cost More to Brew Than Buy](https://hordeledger.com/blog/2026-12-18-black-lotus-halved-in-an-hour-flasks-still-a-loss/): Black Lotus fell from 20g to 9g in an hour and flask materials dropped to 21g. Flasks fell just as fast, so brewing still loses about 2g each.
+- [Snowballs Cost 4g 54s Each Last Week. Today 40,978 Sit at 12c](https://hordeledger.com/blog/2026-12-17-snowballs-fell-from-4g-54s-to-12c-in-a-week/): Winter Veil took Snowballs from 4g 54s to 12c in eight days as listings hit 116,515. Small Eggs peaked the day before the event.
+- [Stonescale Oil Costs 1s 39c. The Eel It Is Made From Costs More](https://hordeledger.com/blog/2026-12-16-stonescale-oil-costs-less-than-the-eel/): Stonescale Oil sits 14c above vendor price while the raw eel costs more. Raid week moved the flask, not the oil. Where the potion margin really is.
+- [Seven Leathers Jumped Up to 17x Before Dawn. Most Are Sliding Back](https://hordeledger.com/blog/2026-11-28-seven-leathers-jumped-17x-before-dawn/): Heavy Scorpid Scale went from 9s to 80s in an hour and Chimera Leather from 7s to 93s. Earlier jumps like this were all gone within a day.
+- [Eternal Essence Up 84% in Two Weeks. Illusion Dust Fell 64%](https://hordeledger.com/blog/2026-11-27-eternal-essence-up-84-percent-illusion-dust-down-64/): Greater Eternal Essence hit 3g 47s while Illusion Dust fell to 20s. Top-end enchants like Greater Stats now cost 26% more in materials than a week ago.
+- [Raw Rockscale Cod Jumped 22x in an Hour. The Shelf Was Worth 1g](https://hordeledger.com/blog/2026-11-26-raw-rockscale-cod-jumped-22x-in-an-hour/): Four cheap items rose 15x to 28x overnight on the Horde auction house. Since Nov 12, 86% of such jumps were back near the old price within a day.
+- [Rugged Hide Costs 5s. Cured, It Costs 26g. The Gap Is Salt](https://hordeledger.com/blog/2026-11-25-rugged-hide-costs-5s-cured-it-costs-26g/): Rugged, Thick and Pristine Hide sit at vendor price on the Horde auction house while Cured Rugged Hide costs 26g. The bottleneck is salt.
+- [Raids Open in 15 Days. Protection Potions Just Fell Up to 86%](https://hordeledger.com/blog/2026-11-24-raids-in-15-days-protection-potions-down-up-to-86/): Two weeks before the first raids, Horde raid potions are getting cheaper, not dearer: Greater Nature Protection fell from 4g to 55s 96c in a week.
+- [Starter Herbs Doubled in a Week While Endgame Herbs Fell](https://hordeledger.com/blog/2026-11-23-starter-herbs-doubled-in-a-week-endgame-herbs-fell/): Peacebloom, Silverleaf, Mageroyal, Earthroot and Briarthorn rose 73-107% in a week on the Horde auction house, while Stranglevine fell 55%.
+- [The Price Index Went Flat This Week. The Market Under It Did Not](https://hordeledger.com/blog/2026-11-22-price-index-flat-for-a-week-market-underneath-is-not/): The Horde price index ended the week at 34.2, where it started. Leveling materials rose 20-45% while newer endgame materials lost more than half.
+- [Firebloom and Sungrass Tripled at Dawn. Such Spikes Rarely Last a Day](https://hordeledger.com/blog/2026-11-21-firebloom-sungrass-tripled-spikes-rarely-last-a-day/): Four materials jumped 2x to 17x at the 06:43 scan. Of 895 similar spikes this week, 71% were back near the old price within 12 hours. Sell fast or wait.
+- [Flasks Cost 16g to Brew, and the Margin Is Shrinking by the Day](https://hordeledger.com/blog/2026-11-20-flasks-cost-16g-to-brew-and-the-margin-is-shrinking/): Black Lotus at 9g 48s puts a flask at about 16g in materials. Brewing still pays, but Supreme Power's margin fell from 8g to 2g 80s in two days.
+- [The Blackmaw Hold Gold Exploit: What the Auction House Shows](https://hordeledger.com/blog/2026-11-19-blackmaw-hold-gold-exploit-what-the-auction-house-shows/): Hourly Horde auction house scans across the Blackmaw Hold gold exploit: no price jump. Goods over 10g fell 36% from Nov 13 to 19; Arcanite rose before it went public.
+- [Blue Dragonscale Fell 98% in Nine Days. Black Still Costs 16x More](https://hordeledger.com/blog/2026-11-19-blue-dragonscale-fell-98-percent-in-nine-days/): Blue Dragonscale slid from 4g 8s to 7s 85c, close to its 5s vendor price. Green and Worn are already there. Black holds at 1g 30s and sells fastest.
+- [First Darkmoon Faire: Bear Pelts Tripled, Then Gave It All Back](https://hordeledger.com/blog/2026-11-17-first-darkmoon-faire-bear-pelts-tripled-then-gave-it-back/): Torn Bear Pelt went from 1s 22c to 4s 45c on day two of the first Darkmoon Faire, then back to 1s 20c. Crafted turn-ins never moved.
+- [Journeyman Crates Up Sevenfold, Artisan Crates Down 99%](https://hordeledger.com/blog/2026-11-16-journeyman-crates-up-sevenfold-artisan-crates-down-99/): Waylaid Crates and Sealed Writs split by tier this week: low tiers doubled or more on thinner stock, while Artisan supply grew twelvefold and prices collapsed.
+- [Prices Fell 18% This Week, but Raw Materials Have Stopped](https://hordeledger.com/blog/2026-11-15-prices-down-18-but-raw-materials-have-stopped-falling/): The Horde price index is down 18% on the week, yet trade goods have been flat for three days. Potions, recipes and gear are still falling.
+- [Level-50 Blues Are Halving: Wait to Buy, List Fast](https://hordeledger.com/blog/2026-11-14-level-50-blues-are-halving-wait-to-buy/): Rare gear for level 48+ on the Horde auction house has lost 38% in two days as listings quadrupled. Why the cheap ones aren't flips yet.
+- [Smelting Pays More the Higher the Skill Gate](https://hordeledger.com/blog/2026-11-13-smelting-pays-more-the-higher-the-skill-gate/): Thorium Bar clears about 7s over Thorium Ore after the auction cut; copper and tin clear nothing. Smelting margins on the Horde AH, by skill level.
+- [Five Cheap Staples Repriced Overnight](https://hordeledger.com/blog/2026-11-12-five-cheap-staples-repriced-overnight/): Small Venom Sac, Fish Bowl, Elemental Water and two more jumped 3x to 1,900x in one night on the Horde AH. Which moves are holding and which aren't.
+- [Silk, Heavy Leather and Iron Bar Hit the Vendor Floor](https://hordeledger.com/blog/2026-11-11-silk-heavy-leather-iron-bar-hit-the-vendor-floor/): Iron Bar, Silk Cloth and Heavy Leather are down about 90% since launch and now trade within 20-30% of vendor price: little downside left for crafters.
+- [The first 72 hours of the Horde auction house](https://hordeledger.com/blog/launch-week/): We watched one WoW Forever auction house from launch night on. Prices halved, ammo ran a third of all volume, and most listings that vanish come straight back cheaper. Ten things that stood out.
